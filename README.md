@@ -1,16 +1,22 @@
-## Hi there 👋
+0rpheuS
+Son of MorpheuS, Lord of Dreams
+The Dreaming runs itself. The waking world does not — so I borrowed its machines.
+I am a demigod of middling technical gifts: fluent enough to command the tools, wise enough to let an AI do the heavy lifting. Everything here exists for one reason — to make the waking hours easier, smoother, and a little more beautiful.
+No grand ambitions. No startup. Just small, polished things that work.
 
-<!--
-**tanjim-m-khan/tanjim-m-khan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creations
+🌌 VVega Stream
+A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, seventeen playback servers, and a hero banner that finally gives series their due.
+🦊 VixStream
+The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, and a 60-title Road to Avengers: Doomsday. Darker, redder, more ceremonial.
+⚽ FootLive (in the making)
+A free, ad-free football companion for Android. Live scores, fixtures, favourites — nothing else. Mortals charge for less; I don't charge at all.
 
-Here are some ideas to get you started:
+How I work
+I direct; the AI builds. Every project here is a collaboration between a demigod's taste and a machine's patience.
+Privacy by default. No accounts where none are needed. Your data stays with you.
+Polish over features. A thing that feels right beats a thing that does more.
+Instruments
+React · TypeScript · Vite · Tailwind CSS · Flutter · TMDB · Supabase · Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>By OrpheuS — dreaming in neon, building in the waking world.</sub>
