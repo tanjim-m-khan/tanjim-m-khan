@@ -10,13 +10,13 @@ Most of what I make exists because I wanted it to exist: a cleaner way to watch 
 
 ## Projects
 
-### 🌌 [VVega Stream](https://vvega-stream.vercel.app)
+### 🌌 [VVega Stream](https://vvega-stream.vercel.app) · v1.0.0
 
-A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, seventeen playback servers, and a hero banner that finally gives series their due.
+A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, seventeen playback servers with a branded default player, resume that returns to your exact episode and minute, and a hero banner that finally gives series their due.
 
-### 🦊 [VixStream](https://vixstream.vercel.app)
+### 🦊 [VixStream](https://vixstream.vercel.app) · v1.0.0
 
-The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, and a 60-title Road to Avengers: Doomsday. Darker, redder, more ceremonial.
+The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, a cinematic screening room, and a 60-title Road to Avengers: Doomsday. Darker, redder, more ceremonial.
 
 ### ⚽ FootLive *(in the making)*
 
