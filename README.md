@@ -1,16 +1,14 @@
 # 0rpheuS
 
-### Son of MorpheuS, Lord of Dreams
+> Accounting by day. Building for the night.
 
-> The Dreaming runs itself. The waking world does not — so I borrowed its machines.
+I'm Tanjim — an accounting student in Dhaka who builds small, polished web apps on the side, with my AI partner Orion doing the heavy lifting. I direct, it builds; the taste and the final say are mine.
 
-I am a demigod of middling technical gifts: fluent enough to command the tools, wise enough to let an AI do the heavy lifting. Everything here exists for one reason — to make the waking hours easier, smoother, and a little more beautiful.
-
-No grand ambitions. No startup. Just small, polished things that work.
+Most of what I make exists because I wanted it to exist: a cleaner way to watch series, a football app without ads, tools that respect the person using them. No accounts where none are needed. No tracking. Your data stays with you.
 
 ---
 
-## Creations
+## Projects
 
 ### 🌌 [VVega Stream](https://vvega-stream.vercel.app)
 
@@ -22,19 +20,23 @@ The elder sibling: a film-club streaming experience with a vixen projectionist �
 
 ### ⚽ FootLive *(in the making)*
 
-A free, ad-free football companion for Android. Live scores, fixtures, favourites — nothing else. Mortals charge for less; I don't charge at all.
+A free, ad-free football companion for Android. Live scores, fixtures, favourites — nothing else.
 
 ---
 
 ## How I work
 
-- **I direct; the AI builds.** Every project here is a collaboration between a demigod's taste and a machine's patience.
+- **I direct; the AI builds.** Every project here is a collaboration between my taste and a machine's patience.
 - **Privacy by default.** No accounts where none are needed. Your data stays with you.
 - **Polish over features.** A thing that feels right beats a thing that does more.
 
-## Instruments
+## Tools
 
 React · TypeScript · Vite · Tailwind CSS · Flutter · TMDB · Supabase · Vercel
+
+## Off-screen
+
+Football first — Barça and Argentina, tactics over noise. Series over movies. Story-driven games when the night is long.
 
 ---
 
