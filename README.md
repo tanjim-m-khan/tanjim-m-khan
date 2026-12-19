@@ -4,23 +4,23 @@
 
 I'm Tanjim — an accounting student in Dhaka who builds small, polished web apps on the side, with my AI partner Orion doing the heavy lifting. I direct, it builds; the taste and the final say are mine.
 
-Most of what I make exists because I wanted it to exist: a cleaner way to watch series, a football app without ads, tools that respect the person using them. No accounts where none are needed. No tracking. Your data stays with you.
+Most of what I make exists because I wanted it to exist: a cleaner way to watch series, tools that respect the person using them. No accounts where none are needed. No tracking. Your data stays with you.
 
 ---
 
 ## Projects
 
-### 🌌 [VVega Stream](https://vvega-stream.vercel.app) · v1.0.0
+### 🌌 [VVega Stream](https://vvega-stream.vercel.app) · v1.1.0
 
-A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, seventeen playback servers with a branded default player, resume that returns to your exact episode and minute, and a hero banner that finally gives series their due.
+A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, eighteen playback providers with a branded default player, resume that returns to your exact episode and minute, and a hero banner that finally gives series their due.
 
-### 🦊 [VixStream](https://vixstream.vercel.app) · v1.0.0
+### 🦊 [VixStream](https://vixstream.vercel.app) · v1.2.0
 
-The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, a cinematic screening room, and a 60-title Road to Avengers: Doomsday. Darker, redder, more ceremonial.
+The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, a cinematic screening room, and the 60-title Road to Avengers: Doomsday, now a monument to a road that ended. Accounts sync your library across devices, with 73 character-still avatars to wear. Darker, redder, more ceremonial — held together by its Atlas.
 
-### ⚽ FootLive *(in the making)*
+### ⚽ FootLive *(resting)*
 
-A free, ad-free football companion for Android. Live scores, fixtures, favourites — nothing else.
+A free, ad-free football companion for Android, tabled for now. Live scores, fixtures, favourites — nothing else, when it wakes.
 
 ---
 
@@ -40,4 +40,4 @@ Football first — Barça and Argentina, tactics over noise. Series over movies.
 
 ---
 
-<sub>By OrpheuS — dreaming in neon, building in the waking world.</sub>
+<sub>By 0rpheuS — dreaming in neon, building in the waking world.</sub>
