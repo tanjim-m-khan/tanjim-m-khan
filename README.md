@@ -10,13 +10,13 @@ Most of what I make exists because I wanted it to exist: a cleaner way to watch 
 
 ## Projects
 
-### 🌌 [VVega Stream](https://vvega-stream.vercel.app) · v1.1.0
+### 🌌 [VVega Stream](https://vvega-stream.vercel.app) · v1.1.4
 
-A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, favourites, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, eighteen playback providers with a branded default player, resume that returns to your exact episode and minute, and a hero banner that finally gives series their due.
+A local-first movie & TV discovery and library app — no accounts, no backend, no sign-in. Your watchlist, ratings and Continue Watching live only in your browser, where they belong. Neon violet-and-cyan Liquid Glass, seventeen playback servers with a branded default player, a server remembered for every title, resume that returns to your exact episode and minute, and an installable shell with thumb-reach tabs on phone. Kept deliberately simple: if a thing doesn't earn its place on screen, it goes.
 
-### 🦊 [VixStream](https://vixstream.vercel.app) · v1.2.0
+### 🦊 [VixStream](https://vixstream.vercel.app) · v1.2.2
 
-The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, a cinematic screening room, and the 60-title Road to Avengers: Doomsday, now a monument to a road that ended. Accounts sync your library across devices, with 73 character-still avatars to wear. Darker, redder, more ceremonial — held together by its Atlas.
+The elder sibling: a film-club streaming experience with a vixen projectionist — Tonight's Screening, a mood-based finder, a viewing diary, a cinematic screening room, and the 60-title Road to Avengers: Doomsday, now a monument to a road that ended. Fourteen projection booths, an evening's programme with episode stills and watched seals, accounts that sync your library across devices, and 73 character-still avatars to wear. Darker, redder, more ceremonial — held together by its Atlas.
 
 ### ⚽ FootLive *(resting)*
 
